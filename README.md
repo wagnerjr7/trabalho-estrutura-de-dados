@@ -29,4 +29,4 @@ Este trabalho apresenta Generics em Java, com exemplos de reutilização de cód
    java Main
 
 ## Vídeo da apresentação
-[Coloque aqui o link do vídeo depois de publicá-lo]
+https://youtu.be/Z9-zorkVMT8?si=VJn7jAJxX082u92q
